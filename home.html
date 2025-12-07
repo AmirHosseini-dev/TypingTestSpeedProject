@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Typing Speed</title>
+    <link rel="stylesheet" href="/src/output.css">
+</head>
+
+<body class="bg-cyan-950 h-screen text-white">
+
+    <div class="w-full h-1/5 bg-blue-950 flex justify-center items-center">
+        <h1 class="font-IRSans-Black text-4xl ">تست سنجش سرعت تایپ</h1>
+    </div>
+
+    <div class="flex justify-center items-center w-full bg-green-950 h-1/5">
+        <h2 class=" max-w-4xl font-IRSans-Medium text-3xl ">فرایند سنجش سرعت تایپ بدین گونه است
+            که با شروع تایپ کاربر , تایمر شروع به شمارش زمان میکند
+            !!! و با تایپ هر حرف توسط کاربر مطابقت متن کاربر با متن نمایش داده شده چک میشود.</h2>
+    </div>
+
+    <div class="w-full flex flex-col justify-center items-center mt-10 gap-4 ">
+        <div class="w-1/2 flex-col flex justify-center items-center gap-2">
+            <label class="font-IRSans-Medium text-2xl">متن الگو :</label>
+
+            <p id="textOrginal" class=" font-IRSans-Medium text-2xl bg-gray-600 p-4 rounded-md">این یک متن تست است.</p>
+        </div>
+
+        <div class="w-4/5 flex flex-col justify-center items-center">
+            <textarea name="text" id="typingBox"
+                class="w-3/5 bg-white px-4 rounded-md text-black h-96 outline-none border-4 border-black "></textarea>
+
+        </div>
+    </div>
+
+
+    <div class="mt-10   flex justify-center items-center" dir="ltr">
+
+        <div class="flex items-center w-1/2 justify-between px-10">
+            <p id="timer" class="text-7xl">00:00:00</p>
+
+        
+
+
+        
+            <button id="resetBtn" class="bg-white cursor-pointer border-2 border-gray-500 px-8 py-1 text-black text-3xl">Reset</button>
+
+        </div>
+    </div>
+
+
+    <div class="h-64"></div>
+
+
+<script src="/dist/script.js"></script>
+</body>
+
+</html>

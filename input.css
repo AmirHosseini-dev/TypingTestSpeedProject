@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: IRANSansX1;
+    src: url(/fonts/iransans-fonts/IRANSansX-Regular.woff);
+}
+
+@font-face {
+    font-family: IRANSansX2;
+    src: url(/fonts/iransans-fonts/IRANSansX-Medium.woff);
+}
+
+@font-face {
+    font-family: IRANSansX3;
+    src: url(/fonts/iransans-fonts/IRANSansX-Bold.woff);
+}
+
+@font-face {
+    font-family: IRANSansX4;
+    src: url(/fonts/iransans-fonts/IRANSansX-Black.woff);
+}
+
+@theme {
+
+    --font-IRSans-Regular: "IRANSansX1", sans-serif;
+    --font-IRSans-Medium: "IRANSansX2", sans-serif;
+    --font-IRSans-Bold: "IRANSansX3", sans-serif;
+    --font-IRSans-Black: "IRANSansX4", sans-serif;
+}
+
+@layer utilities{
+    .bg-home {
+        background-image: url(/img/visax-r9DV-EdDmWM-unsplash.jpg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+}
